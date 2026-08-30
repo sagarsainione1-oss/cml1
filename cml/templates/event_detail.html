@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ event.name }} - CML</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="/static/images/CML-Logo.jpg" alt="CML Logo" class="logo-image">
+                <div class="logo-text">
+                    <div class="logo-main">CML</div>
+                    <div class="logo-sub">Center for Multifaceted Learning</div>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/events">Events</a></li>
+                <li><a href="/events/archive">Archive</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="section" style="padding-top: 8rem;">
+        <div class="container">
+            <img src="{{ image_src(event.image, 'events', 'placeholder-event.jpg') }}" alt="{{ event.name }}" class="event-image">
+            <h1>{{ event.name }}</h1>
+            <p class="event-date">{{ event.formatted_date }}</p>
+            <p>{{ event.description }}</p>
+            <p><strong>Venue:</strong> {{ event.venue }}</p>
+            {% if event.registration_link %}
+            <a href="{{ event.registration_link }}" class="btn" target="_blank" rel="noopener">Register</a>
+            {% endif %}
+            <a href="/events" class="btn btn-secondary">Back to Events</a>
+        </div>
+    </section>
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

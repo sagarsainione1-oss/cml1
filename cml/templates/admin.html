@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - College Website</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <!-- Enhanced Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <!-- CML Logo on Left -->
+        <div class="logo-container">
+            <img src="/static/images/CML-Logo.jpg" alt="CML Logo" class="logo-image" onerror="this.src='https://via.placeholder.com/50x50/2563eb/ffffff?text=CML'">
+            <div class="logo-text">
+                <div class="logo-main">CML </div>
+                <div class="logo-sub">Center for Multifaceted Learning</div>
+            </div>
+        </div>
+        
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/events">Events</a></li>
+            <li><a href="/team">Team</a></li>
+            <li><a href="/gallery">Gallery</a></li>
+            <li><a href="/join">Join Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+        
+        <!-- GNDEC Logo + Dashboard on Right -->
+        <div class="gndec-logo-right">
+            <a href="https://gndec.ac.in" target="_blank" title="Visit GNDEC Official Website">
+            <img src="/static/images/gndec-logo.jpg" alt="GNDEC Logo" class="gndec-logo-image" onerror="this.src='https://via.placeholder.com/45x45/7c3aed/ffffff?text=GNDEC'">
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <div class="nav-actions">
+            <button class="theme-toggle">🌙</button>
+            <button class="mobile-menu">☰</button>
+        </div>
+    </div>
+</nav>
+    
+    <section class="section" style="padding-top: 8rem;">
+        <h1>Admin Panel</h1>
+        <h2>Membership Applications</h2>
+        <table id="members-table" class="admin-table">
+            <thead>
+                <tr><th>ID</th><th>Name</th><th>Email</th><th>Phone</th><th>Department</th><th>Year</th><th>Status</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <h2>Contacts</h2>
+        <table id="contacts-table" class="admin-table">
+            <thead>
+                <tr><th>ID</th><th>Name</th><th>Email</th><th>Subject</th><th>Message</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+    
+    <footer class="footer">
+        <p>Contact: cmlgndec2021@gmail.com</p>
+    </footer>
+    <script src="/static/js/script.js"></script>
+    <script src="/static/js/admin.js"></script>
+</body>
+</html>

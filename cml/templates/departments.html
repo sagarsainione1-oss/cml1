@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments - CML  | GNDEC Ludhiana</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <!-- Enhanced Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <!-- CML Logo on Left -->
+        <div class="logo-container">
+            <img src="/static/images/CML-Logo.jpg" alt="CML Logo" class="logo-image" onerror="this.src='https://via.placeholder.com/50x50/2563eb/ffffff?text=CML'">
+            <div class="logo-text">
+                <div class="logo-main">CML </div>
+                <div class="logo-sub">Center for Multifaceted Learning</div>
+            </div>
+        </div>
+        
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/events">Events</a></li>
+            <li><a href="/team">Team</a></li>
+            <li><a href="/gallery">Gallery</a></li>
+            <li><a href="/join">Join Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+        
+        <!-- GNDEC Logo + Dashboard on Right -->
+        <div class="gndec-logo-right">
+            <a href="https://gndec.ac.in" target="_blank" title="Visit GNDEC Official Website">
+            <img src="/static/images/gndec-logo.jpg" alt="GNDEC Logo" class="gndec-logo-image" onerror="this.src='https://via.placeholder.com/45x45/7c3aed/ffffff?text=GNDEC'">
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <div class="nav-actions">
+            <button class="theme-toggle">🌙</button>
+            <button class="mobile-menu">☰</button>
+        </div>
+    </div>
+</nav>
+    <!-- Hero Section -->
+    <section class="hero departments-hero">
+        <div class="hero-content">
+            <h1>Academic Departments</h1>
+            <p>Explore the diverse engineering departments at GNDEC and their collaboration with CML </p>
+        </div>
+    </section>
+
+    <!-- Departments Grid -->
+    <section class="section">
+        <h2 class="section-title">Engineering Departments</h2>
+        <p class="section-subtitle">GNDEC offers comprehensive engineering education across various disciplines</p>
+        
+        <div class="cards-grid">
+            <div class="card fade-in">
+                <div class="card-icon">💻</div>
+                <h3>Computer Science & Engineering</h3>
+                <p>Focus on software development, algorithms, artificial intelligence, and computer systems.</p>
+                <div class="department-info">
+                    <span>🏛️ Established: 1999</span>
+                    <span>👨‍🏫 Faculty: 45+</span>
+                    <span>🎓 Labs: 8</span>
+                </div>
+                <button class="btn" onclick="showNotification('Computer Science department details coming soon!', 'info')">Learn More</button>
+            </div>
+            
+            <div class="card fade-in">
+                <div class="card-icon">🔌</div>
+                <h3>Electronics & Communication</h3>
+                <p>Specializing in electronics, communication systems, VLSI design, and embedded systems.</p>
+                <div class="department-info">
+                    <span>🏛️ Established: 1996</span>
+                    <span>👨‍🏫 Faculty: 40+</span>
+                    <span>🎓 Labs: 10</span>
+                </div>
+                <button class="btn" onclick="showNotification('Electronics department details coming soon!', 'info')">Learn More</button>
+            </div>
+            
+            <div class="card fade-in">
+                <div class="card-icon">⚙️</div>
+                <h3>Mechanical Engineering</h3>
+                <p>Focus on mechanical systems, thermodynamics, manufacturing, and automotive engineering.</p>
+                <div class="department-info">
+                    <span>🏛️ Established: 1956</span>
+                    <span>👨‍🏫 Faculty: 50+</span>
+                    <span>🎓 Labs: 12</span>
+                </div>
+                <button class="btn" onclick="showNotification('Mechanical department details coming soon!', 'info')">Learn More</button>
+            </div>
+            
+            <div class="card fade-in">
+                <div class="card-icon">🏗️</div>
+                <h3>Civil Engineering</h3>
+                <p>Specializing in structural engineering, construction management, and environmental engineering.</p>
+                <div class="department-info">
+                    <span>🏛️ Established: 1956</span>
+                    <span>👨‍🏫 Faculty: 35+</span>
+                    <span>🎓 Labs: 8</span>
+                </div>
+                <button class="btn" onclick="showNotification('Civil department details coming soon!', 'info')">Learn More</button>
+            </div>
+            
+            <div class="card fade-in">
+                <div class="card-icon">⚡</div>
+                <h3>Electrical Engineering</h3>
+                <p>Focus on power systems, electrical machines, control systems, and renewable energy.</p>
+                <div class="department-info">
+                    <span>🏛️ Established: 1996</span>
+                    <span>👨‍🏫 Faculty: 30+</span>
+                    <span>🎓 Labs: 6</span>
+                </div>
+                <button class="btn" onclick="showNotification('Electrical department details coming soon!', 'info')">Learn More</button>
+            </div>
+            
+            <div class="card fade-in">
+                <div class="card-icon">📱</div>
+                <h3>Information Technology</h3>
+                <p>Specializing in network security, database systems, web technologies, and IT infrastructure.</p>
+                <div class="department-info">
+                    <span>🏛️ Established: 2001</span>
+                    <span>👨‍🏫 Faculty: 25+</span>
+                    <span>🎓 Labs: 5</span>
+                </div>
+                <button class="btn" onclick="showNotification('IT department details coming soon!', 'info')">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CML  Collaboration -->
+    <section class="section" style="background: var(--bg-light);">
+        <h2 class="section-title">CML  Collaboration</h2>
+        <p class="section-subtitle">How CML  works with different departments to enhance student learning</p>
+        
+        <div class="cards-grid">
+            <div class="card fade-in">
+                <h3>Inter-Departmental Projects</h3>
+                <p>Collaborative projects that bring together students from different engineering backgrounds to solve complex problems.</p>
+                <ul>
+                    <li>🤝 Cross-disciplinary teams</li>
+                    <li>💡 Real-world problem solving</li>
+                    <li>🎯 Industry-relevant projects</li>
+                </ul>
+            </div>
+            
+            <div class="card fade-in">
+                <h3>Department-Specific Workshops</h3>
+                <p>Tailored workshops and seminars focusing on department-specific technologies and skills.</p>
+                <ul>
+                    <li>🔧 Technical skill development</li>
+                    <li>📊 Department-focused content</li>
+                    <li>👥 Expert-led sessions</li>
+                </ul>
+            </div>
+            
+            <div class="card fade-in">
+                <h3>Research Collaboration</h3>
+                <p>Partnership with department faculty for research projects and innovation initiatives.</p>
+                <ul>
+                    <li>🔬 Research opportunities</li>
+                    <li>💡 Innovation projects</li>
+                    <li>📚 Academic guidance</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Same footer as other pages -->
+    </footer>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

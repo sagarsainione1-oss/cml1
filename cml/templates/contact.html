@@ -1,0 +1,695 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CML | GNDEC Ludhiana</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Enhanced Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <!-- CML Logo on Left -->
+        <div class="logo-container">
+            <img src="/static/images/CML-Logo.jpg" alt="CML Logo" class="logo-image" onerror="this.src='https://via.placeholder.com/50x50/2563eb/ffffff?text=CML'">
+            <div class="logo-text">
+                <div class="logo-main">CML </div>
+                <div class="logo-sub">Center for Multifaceted Learning</div>
+            </div>
+        </div>
+        
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/events">Events</a></li>
+            <li><a href="/team">Team</a></li>
+            <li><a href="/gallery">Gallery</a></li>
+            <li><a href="/join">Join Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+        
+        <!-- GNDEC Logo + Dashboard on Right -->
+        <div class="gndec-logo-right">
+            <a href="https://gndec.ac.in" target="_blank" title="Visit GNDEC Official Website">
+            <img src="/static/images/gndec-logo.jpg" alt="GNDEC Logo" class="gndec-logo-image" onerror="this.src='https://via.placeholder.com/45x45/7c3aed/ffffff?text=GNDEC'">
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <div class="nav-actions">
+            <button class="theme-toggle">🌙</button>
+            <button class="mobile-menu">☰</button>
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="hero contact-hero">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our team for any queries, suggestions, or collaborations</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid-enhanced">
+                <!-- Contact Information -->
+                <div class="contact-info-card">
+                    <div class="contact-info-header">
+                        <h2><i class="fas fa-comments"></i> Get In Touch</h2>
+                        <p>We're here to help and answer any questions you might have</p>
+                    </div>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method-item">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-details">
+                                <h3>Email Us</h3>
+                                <p>cmlgndec2021@gmail.com</p>
+                                <span>We'll reply within 24 hours</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method-item">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-details">
+                                <h3>Call Us</h3>
+                                <p>+91 123-456-7890</p>
+                                <span>Mon-Fri from 9am to 5pm</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method-item">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-details">
+                                <h3>Visit Us</h3>
+                                <p>Gill Park, Gill Road</p>
+                                <span>Ludhiana 141006, Punjab</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-connect">
+                        <h4>Follow Our Activities</h4>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/cmlgndec?igsh=aDU3MzVvazMzOGk1" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.facebook.com/people/CML-GNDEC/100090171065788/#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="form-container-attractive">
+                    <div class="form-header">
+                        <h2><i class="fas fa-paper-plane"></i> Send Us a Message</h2>
+                        <p>Fill out the form below and we'll get back to you shortly</p>
+                    </div>
+                    
+                    <form id="contact-form" class="attractive-form">
+                        <div class="form-group-attractive">
+                            <div class="input-with-icon">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="name" placeholder="Your Full Name" required>
+                            </div>
+                            <div class="form-line"></div>
+                        </div>
+                        
+                        <div class="form-group-attractive">
+                            <div class="input-with-icon">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" placeholder="Your Email Address" required>
+                            </div>
+                            <div class="form-line"></div>
+                        </div>
+                        
+                        <div class="form-group-attractive">
+                            <div class="input-with-icon">
+                                <i class="fas fa-edit"></i>
+                                <textarea id="message" placeholder="Your Message..." rows="4" required></textarea>
+                            </div>
+                            <div class="form-line"></div>
+                            <div class="char-counter">
+                                <span id="char-count">0</span>/500 characters
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit-attractive">
+                            <span class="btn-text">Send Message</span>
+                            <i class="fas fa-paper-plane btn-icon"></i>
+                            <div class="btn-shine"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section section-sm" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="map-section-header">
+                <h2 class="section-title">Find Us at GNDEC Campus</h2>
+                <p class="section-subtitle">Visit us at the Center for Multi-Faceted Learning, Guru Nanak Dev Engineering College</p>
+            </div>
+            
+            <div class="map-container-attractive">
+                <div class="map-frame">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3418.123456789012!2d75.859243!3d30.8590109!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a838f7362023b%3A0x62adc434a157323b!2sCenter%20for%20Multi-Faceted%20Learning%2C%20Guru%20Nanak%20Dev%20Engineering%20College!5e0!3m2!1sen!2sin!4v1234567890" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0; border-radius: var(--radius-xl);" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        title="CML  Location at GNDEC">
+                    </iframe>
+                </div>
+                <div class="map-overlay">
+                    <div class="location-info">
+                        <h3><i class="fas fa-map-pin"></i> Our Location</h3>
+                        <p>Center for Multi-Faceted Learning<br>
+                        Guru Nanak Dev Engineering College<br>
+                        Gill Park, Gill Road, Ludhiana 141006</p>
+                        <a href="https://maps.google.com/?q=30.8590109,75.8618233" target="_blank" class="btn btn-outline btn-sm">
+                            <i class="fas fa-directions"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="/static/images/CML-Logo.jpg" alt="CML Logo" class="footer-logo-img" onerror="this.src='https://via.placeholder.com/40x40/2563eb/ffffff?text=CML'">
+                    <div class="footer-logo-text">
+                        <div class="footer-logo-main">CML </div>
+                        <div class="footer-logo-sub">Center for Multifaceted Learning</div>
+                    </div>
+                </div>
+                <p class="footer-description">
+                    Center for Multifaceted Learning - Promoting holistic development of students through innovative education and skill development at GNDEC.
+                </p>
+                <div class="footer-logo">
+                    <img src="/static/images/gndec-logo.jpg" alt="GNDEC Logo" class="footer-logo-img" onerror="this.src='https://via.placeholder.com/40x40/7c3aed/ffffff?text=GNDEC'">
+                    <div class="footer-logo-text">
+                        <div class="footer-logo-main">GNDEC</div>
+                        <div class="footer-logo-sub">Guru Nanak Dev Engineering College</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About CML</a></li>
+                    <li><a href="/team">Our Team</a></li>
+                    <li><a href="/events">Events</a></li>
+                    <li><a href="/gallery">Gallery</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="footer-heading"> Activities</h3>
+                <ul class="footer-links">
+                    <li><a href="/workshops">Workshops</a></li>
+                    <li><a href="/seminars">Seminars</a></li>
+                    <li><a href="/competitions">Competitions</a></li>
+                    <li><a href="/projects">Projects</a></li>
+                    <li><a href="/mentorship">Mentorship</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3 class="footer-heading">Contact Us</h3>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <a href="mailto:cmlgndec2021@gmail.com">cmlgndec2021@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <a href="tel:+911234567890">+91 123-456-7890</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h4>Address</h4>
+                        <p>Gill Park, Gill Road, Ludhiana 141006, Punjab, India</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Center for Multifaceted Learning, GNDEC. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/script.js"></script>
+    
+    <style>
+        /* Enhanced Contact Section Styles */
+        .contact-grid-enhanced {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: var(--space-12);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-info-card {
+            background: var(--bg);
+            padding: var(--space-12);
+            border-radius: var(--radius-2xl);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-xl);
+            height: fit-content;
+            position: sticky;
+            top: var(--space-12);
+        }
+
+        .contact-info-header h2 {
+            font-size: var(--font-size-3xl);
+            font-weight: 800;
+            margin-bottom: var(--space-4);
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+        }
+
+        .contact-info-header p {
+            color: var(--text-secondary);
+            margin-bottom: var(--space-8);
+            line-height: 1.6;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-6);
+            margin-bottom: var(--space-8);
+        }
+
+        .contact-method-item {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-4);
+            padding: var(--space-4);
+            border-radius: var(--radius-lg);
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+
+        .contact-method-item:hover {
+            border-color: var(--primary);
+            background: rgba(37, 99, 235, 0.05);
+            transform: translateX(5px);
+        }
+
+        .method-icon {
+            background: var(--gradient-primary);
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-lg);
+            flex-shrink: 0;
+        }
+
+        .method-details h3 {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            margin-bottom: var(--space-1);
+            color: var(--text);
+        }
+
+        .method-details p {
+            font-size: var(--font-size-base);
+            font-weight: 500;
+            color: var(--primary);
+            margin-bottom: var(--space-1);
+        }
+
+        .method-details span {
+            font-size: var(--font-size-sm);
+            color: var(--text-muted);
+        }
+
+        .social-connect h4 {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            margin-bottom: var(--space-4);
+            color: var(--text);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: var(--space-3);
+        }
+
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: var(--radius-lg);
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: var(--font-size-lg);
+        }
+
+        .social-icon:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Enhanced Form Styles */
+        .form-container-attractive {
+            background: var(--bg);
+            padding: var(--space-12);
+            border-radius: var(--radius-2xl);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-xl);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-container-attractive::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-primary);
+        }
+
+        .form-header h2 {
+            font-size: var(--font-size-2xl);
+            font-weight: 700;
+            margin-bottom: var(--space-2);
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+        }
+
+        .form-header p {
+            color: var(--text-secondary);
+            margin-bottom: var(--space-8);
+        }
+
+        .attractive-form {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-6);
+        }
+
+        .form-group-attractive {
+            position: relative;
+        }
+
+        .input-with-icon {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-with-icon i {
+            position: absolute;
+            left: var(--space-4);
+            color: var(--text-muted);
+            z-index: 2;
+            transition: var(--transition);
+        }
+
+        .input-with-icon input,
+        .input-with-icon textarea {
+            width: 100%;
+            padding: var(--space-4) var(--space-4) var(--space-4) var(--space-12);
+            border: 2px solid var(--border);
+            border-radius: var(--radius-lg);
+            font-size: var(--font-size-base);
+            transition: var(--transition);
+            background: var(--bg);
+            color: var(--text);
+            font-family: inherit;
+            resize: vertical;
+        }
+
+        .input-with-icon input:focus,
+        .input-with-icon textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            padding-left: var(--space-5);
+        }
+
+        .input-with-icon input:focus + .form-line,
+        .input-with-icon textarea:focus + .form-line {
+            transform: scaleX(1);
+        }
+
+        .input-with-icon input:focus ~ i,
+        .input-with-icon textarea:focus ~ i {
+            color: var(--primary);
+            transform: scale(1.1);
+        }
+
+        .form-line {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--gradient-primary);
+            transform: scaleX(0);
+            transition: var(--transition);
+            border-radius: 1px;
+        }
+
+        .char-counter {
+            text-align: right;
+            font-size: var(--font-size-sm);
+            color: var(--text-muted);
+            margin-top: var(--space-2);
+        }
+
+        .btn-submit-attractive {
+            position: relative;
+            overflow: hidden;
+            padding: var(--space-5) var(--space-10);
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            border: none;
+            border-radius: var(--radius-xl);
+            background: var(--gradient-primary);
+            color: var(--white);
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-3);
+            margin-top: var(--space-4);
+        }
+
+        .btn-shine {
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: var(--transition-slow);
+        }
+
+        .btn-submit-attractive:hover .btn-shine {
+            left: 100%;
+        }
+
+        .btn-submit-attractive:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Enhanced Map Section */
+        .map-section-header {
+            text-align: center;
+            margin-bottom: var(--space-8);
+        }
+
+        .map-container-attractive {
+            position: relative;
+            border-radius: var(--radius-2xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            transition: var(--transition);
+        }
+
+        .map-container-attractive:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .map-frame {
+            position: relative;
+            z-index: 1;
+        }
+
+        .map-overlay {
+            position: absolute;
+            top: var(--space-6);
+            right: var(--space-6);
+            z-index: 2;
+            background: var(--bg);
+            padding: var(--space-6);
+            border-radius: var(--radius-xl);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-lg);
+            max-width: 250px;
+        }
+
+        .location-info h3 {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            margin-bottom: var(--space-3);
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: var(--space-2);
+        }
+
+        .location-info p {
+            color: var(--text-secondary);
+            margin-bottom: var(--space-4);
+            line-height: 1.5;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-grid-enhanced {
+                grid-template-columns: 1fr;
+                gap: var(--space-8);
+            }
+            
+            .contact-info-card {
+                position: static;
+            }
+            
+            .map-overlay {
+                position: static;
+                max-width: none;
+                margin-top: var(--space-4);
+            }
+            
+            .form-container-attractive,
+            .contact-info-card {
+                padding: var(--space-8);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contact-method-item {
+                flex-direction: column;
+                text-align: center;
+                gap: var(--space-3);
+            }
+            
+            .method-icon {
+                align-self: center;
+            }
+        }
+    </style>
+
+    <script>
+        // Character counter for message textarea
+        document.addEventListener('DOMContentLoaded', function() {
+            const messageTextarea = document.getElementById('message');
+            const charCount = document.getElementById('char-count');
+            
+            if (messageTextarea && charCount) {
+                messageTextarea.addEventListener('input', function() {
+                    const count = this.value.length;
+                    charCount.textContent = count;
+                    
+                    if (count > 450) {
+                        charCount.style.color = 'var(--error)';
+                    } else if (count > 400) {
+                        charCount.style.color = 'var(--warning)';
+                    } else {
+                        charCount.style.color = 'var(--text-muted)';
+                    }
+                });
+            }
+            
+            // Form submission with animation
+            const contactForm = document.getElementById('contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const submitBtn = this.querySelector('.btn-submit-attractive');
+                    const btnText = submitBtn.querySelector('.btn-text');
+                    const btnIcon = submitBtn.querySelector('.btn-icon');
+                    
+                    // Show loading state
+                    btnText.textContent = 'Sending...';
+                    btnIcon.className = 'fas fa-spinner fa-spin';
+                    submitBtn.disabled = true;
+                    
+                    // Simulate form submission
+                    setTimeout(() => {
+                        btnText.textContent = 'Message Sent!';
+                        btnIcon.className = 'fas fa-check';
+                        submitBtn.style.background = 'var(--success)';
+                        
+                        setTimeout(() => {
+                            btnText.textContent = 'Send Message';
+                            btnIcon.className = 'fas fa-paper-plane';
+                            submitBtn.style.background = '';
+                            submitBtn.disabled = false;
+                            contactForm.reset();
+                            document.getElementById('char-count').textContent = '0';
+                        }, 2000);
+                    }, 1500);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

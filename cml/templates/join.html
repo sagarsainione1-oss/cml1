@@ -1,0 +1,342 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join CML  - GNDEC Ludhiana</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <!-- Enhanced Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <!-- CML Logo on Left -->
+        <div class="logo-container">
+            <img src="/static/images/CML-Logo.jpg" alt="CML Logo" class="logo-image" onerror="this.src='https://via.placeholder.com/50x50/2563eb/ffffff?text=CML'">
+            <div class="logo-text">
+                <div class="logo-main">CML </div>
+                <div class="logo-sub">Center for Multifaceted Learning</div>
+            </div>
+        </div>
+        
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/events">Events</a></li>
+            <li><a href="/team">Team</a></li>
+            <li><a href="/gallery">Gallery</a></li>
+            <li><a href="/join">Join Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+        
+        <!-- GNDEC Logo + Dashboard on Right -->
+        <div class="gndec-logo-right">
+            <a href="https://gndec.ac.in" target="_blank" title="Visit GNDEC Official Website">
+            <img src="/static/images/gndec-logo.jpg" alt="GNDEC Logo" class="gndec-logo-image" onerror="this.src='https://via.placeholder.com/45x45/7c3aed/ffffff?text=GNDEC'">
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <div class="nav-actions">
+            <button class="theme-toggle">🌙</button>
+            <button class="mobile-menu">☰</button>
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="hero join-hero">
+        <div class="hero-content">
+            <h1>Join CML </h1>
+            <p>Become part of our community and unlock opportunities for growth, learning, and networking</p>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section">
+        <h2 class="section-title">Why Join CML ?</h2>
+        <p class="section-subtitle">Discover the amazing benefits of being a CML  member</p>
+        
+        <div class="cards-grid">
+            <div class="card fade-in">
+                <div class="card-icon">🚀</div>
+                <h3>Skill Development</h3>
+                <p>Learn cutting-edge technologies and develop practical skills through hands-on workshops and projects.</p>
+            </div>
+            
+            <div class="card fade-in">
+                <div class="card-icon">🤝</div>
+                <h3>Networking</h3>
+                <p>Connect with like-minded students, alumni, and industry professionals for career opportunities.</p>
+            </div>
+            
+            <div class="card fade-in">
+                <div class="card-icon">🏆</div>
+                <h3>Leadership</h3>
+                <p>Develop leadership skills by organizing events and taking responsibilities in club activities.</p>
+            </div>
+            
+            <div class="card fade-in">
+                <div class="card-icon">💼</div>
+                <h3>Career Growth</h3>
+                <p>Enhance your resume with club activities and gain valuable experience for your career.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Types -->
+    <section class="section" style="background: var(--bg-light);">
+        <h2 class="section-title">Membership Types</h2>
+        <p class="section-subtitle">Choose the membership that suits you best</p>
+        
+        <div class="cards-grid">
+            <div class="card fade-in">
+                <h3>Regular Member</h3>
+                <div class="price">Free</div>
+                <ul class="benefits-list">
+                    <li>✅ Access to all workshops</li>
+                    <li>✅ Participation in events</li>
+                    <li>✅  communications</li>
+                    <li>✅ Learning resources</li>
+                    <li>❌ Event organizing rights</li>
+                </ul>
+                <button class="btn" onclick="scrollToForm()">Join as Member</button>
+            </div>
+            
+            <div class="card fade-in" style="border: 2px solid var(--primary); transform: scale(1.05);">
+                <div class="popular-badge">Most Popular</div>
+                <h3>Core Team Member</h3>
+                <div class="price">By Selection</div>
+                <ul class="benefits-list">
+                    <li>✅ All Regular benefits</li>
+                    <li>✅ Event organizing rights</li>
+                    <li>✅ Leadership opportunities</li>
+                    <li>✅ Team collaboration</li>
+                    <li>✅ Special training sessions</li>
+                </ul>
+                <button class="btn" onclick="scrollToForm()">Apply for Core Team</button>
+            </div>
+            
+            <div class="card fade-in">
+                <h3>Volunteer</h3>
+                <div class="price">Flexible</div>
+                <ul class="benefits-list">
+                    <li>✅ Event participation</li>
+                    <li>✅ Help organize events</li>
+                    <li>✅ Gain experience</li>
+                    <li>✅ Network with team</li>
+                    <li>❌ Voting rights</li>
+                </ul>
+                <button class="btn" onclick="scrollToForm()">Become Volunteer</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="section" id="application-form">
+        <h2 class="section-title">Join CML </h2>
+        <p class="section-subtitle">Fill out the form below to become a member of our community</p>
+        
+        <div class="form-container">
+            <form id="join-form">
+                <div class="form-group">
+                    <label for="name" class="form-label">Full Name *</label>
+                    <input type="text" id="name" name="name" class="form-input" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email" class="form-label">Email Address *</label>
+                    <input type="email" id="email" name="email" class="form-input" required placeholder="Enter your email address">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone" class="form-label">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" class="form-input" required placeholder="Enter your phone number">
+                </div>
+                
+                <div class="form-group">
+                    <label for="department" class="form-label">Department *</label>
+                    <select id="department" name="department" class="form-input" required>
+                        <option value="">Select your department</option>
+                        <option value="Computer Science">Computer Science & Engineering</option>
+                        <option value="Information Technology">Information Technology</option>
+                        <option value="Electronics">Electronics & Communication</option>
+                        <option value="Mechanical">Mechanical Engineering</option>
+                        <option value="Civil">Civil Engineering</option>
+                        <option value="Electrical">Electrical Engineering</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="year" class="form-label">Current Year *</label>
+                    <select id="year" name="year" class="form-input" required>
+                        <option value="">Select your year</option>
+                        <option value="1st Year">1st Year</option>
+                        <option value="2nd Year">2nd Year</option>
+                        <option value="3rd Year">3rd Year</option>
+                        <option value="4th Year">4th Year</option>
+                        <option value="Final Year">Final Year</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="interests" class="form-label">Areas of Interest</label>
+                    <select id="interests" name="interests" class="form-input" multiple>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Mobile Development">Mobile Development</option>
+                        <option value="AI/ML">Artificial Intelligence & Machine Learning</option>
+                        <option value="Data Science">Data Science</option>
+                        <option value="IoT">Internet of Things</option>
+                        <option value="Cybersecurity">Cybersecurity</option>
+                        <option value="UI/UX Design">UI/UX Design</option>
+                        <option value="Cloud Computing">Cloud Computing</option>
+                    </select>
+                    <small>Hold Ctrl/Cmd to select multiple interests</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message" class="form-label">Why do you want to join CML ? *</label>
+                    <textarea id="message" name="message" class="form-input" rows="4" required placeholder="Tell us about your interests and what you hope to gain from joining CML ..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="membership-type" class="form-label">Membership Type *</label>
+                    <select id="membership-type" name="membership_type" class="form-input" required>
+                        <option value="">Select membership type</option>
+                        <option value="Regular Member">Regular Member</option>
+                        <option value="Core Team">Core Team Member</option>
+                        <option value="Volunteer">Volunteer</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn btn-lg" style="width: 100%;">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: var(--bg-light);">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        
+        <div class="faq-container">
+            <div class="faq-item fade-in">
+                <h3>Who can join CML ?</h3>
+                <p>Any student from GNDEC regardless of department or year can join CML . We welcome students from all backgrounds who are passionate about learning and technology.</p>
+            </div>
+            
+            <div class="faq-item fade-in">
+                <h3>Is there any membership fee?</h3>
+                <p>No, CML  membership is completely free for all GNDEC students. We believe in making quality education and skill development accessible to everyone.</p>
+            </div>
+            
+            <div class="faq-item fade-in">
+                <h3>How often are events organized?</h3>
+                <p>We organize 2-3 events per month including workshops, seminars, and competitions. You'll receive regular updates about upcoming events.</p>
+            </div>
+            
+            <div class="faq-item fade-in">
+                <h3>Can I join the core team?</h3>
+                <p>Yes! Core team positions are open to active members who show dedication and leadership potential. You can apply through the membership form.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="/static/images/CML-Logo.jpg" alt="CML Logo" class="footer-logo-img" onerror="this.src='https://via.placeholder.com/40x40/2563eb/ffffff?text=CML'">
+                    <div class="footer-logo-text">
+                        <div class="footer-logo-main">CML </div>
+                        <div class="footer-logo-sub">Center for Multifaceted Learning</div>
+                    </div>
+                </div>
+                <p class="footer-description">
+                    Center for Multifaceted Learning - Promoting holistic development of students through innovative education and skill development at GNDEC.
+                </p>
+                <div class="footer-logo">
+                    <img src="/static/images/gndec-logo.jpg" alt="GNDEC Logo" class="footer-logo-img" onerror="this.src='https://via.placeholder.com/40x40/7c3aed/ffffff?text=GNDEC'">
+                    <div class="footer-logo-text">
+                        <div class="footer-logo-main">GNDEC</div>
+                        <div class="footer-logo-sub">Guru Nanak Dev Engineering College</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About CML</a></li>
+                    <li><a href="/team">Our Team</a></li>
+                    <li><a href="/events">Events</a></li>
+                    <li><a href="/gallery">Gallery</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3 class="footer-heading"> Activities</h3>
+                <ul class="footer-links">
+                    <li><a href="/workshops">Workshops</a></li>
+                    <li><a href="/seminars">Seminars</a></li>
+                    <li><a href="/competitions">Competitions</a></li>
+                    <li><a href="/projects">Projects</a></li>
+                    <li><a href="/mentorship">Mentorship</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3 class="footer-heading">Contact Us</h3>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <a href="mailto:cmlgndec2021@gmail.com">cmlgndec2021@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <a href="tel:+911234567890">+91 123-456-7890</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h4>Address</h4>
+                        <p>Gill Park, Gill Road, Ludhiana 141006, Punjab, India</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Center for Multifaceted Learning, GNDEC. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/script.js"></script>
+    <script>
+        function scrollToForm() {
+            document.getElementById('application-form').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Additional form handling for join page
+        document.getElementById('join-form')?.addEventListener('submit', function(e) {
+            const membershipType = document.getElementById('membership-type').value;
+            if (membershipType === 'Core Team') {
+                if (!confirm('Core Team applications require additional commitment. Are you sure you want to apply for Core Team?')) {
+                    e.preventDefault();
+                }
+            }
+        });
+    </script>
+</body>
+</html>

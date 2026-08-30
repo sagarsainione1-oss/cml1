@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - College Website</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <!-- Enhanced Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+        <!-- CML Logo on Left -->
+        <div class="logo-container">
+            <img src="/static/images/CML-Logo.jpg" alt="CML Logo" class="logo-image" onerror="this.src='https://via.placeholder.com/50x50/2563eb/ffffff?text=CML'">
+            <div class="logo-text">
+                <div class="logo-main">CML </div>
+                <div class="logo-sub">Center for Multifaceted Learning</div>
+            </div>
+        </div>
+        
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/events">Events</a></li>
+            <li><a href="/team">Team</a></li>
+            <li><a href="/gallery">Gallery</a></li>
+            <li><a href="/join">Join Us</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+        
+        <!-- GNDEC Logo + Dashboard on Right -->
+        <div class="gndec-logo-right">
+            <a href="https://gndec.ac.in" target="_blank" title="Visit GNDEC Official Website">
+            <img src="/static/images/gndec-logo.jpg" alt="GNDEC Logo" class="gndec-logo-image" onerror="this.src='https://via.placeholder.com/45x45/7c3aed/ffffff?text=GNDEC'">
+            </a>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <div class="nav-actions">
+            <button class="theme-toggle">🌙</button>
+            <button class="mobile-menu">☰</button>
+        </div>
+    </div>
+</nav>
+    
+    <section class="hero">
+        <div>
+            <h1>Admissions</h1>
+            <p>Apply to join our community.</p>
+        </div>
+    </section>
+    
+    <section class="form">
+        <h2>Application Form</h2>
+        <form id="admission-form">
+            <input type="text" id="name" placeholder="Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="tel" id="phone" placeholder="Phone" required>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Engineering">Engineering</option>
+            </select>
+            <textarea id="message" placeholder="Message" rows="4"></textarea>
+            <button type="submit" class="btn">Submit Application</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>Contact: info@college.com | Social: FB, Twitter</p>
+    </footer>
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
